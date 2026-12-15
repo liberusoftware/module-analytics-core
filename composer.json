@@ -20,7 +20,7 @@
       "name": "analytics-core"
     }
   },
-  "version": "1.9.4",
+  "version": "1.9.5",
   "autoload-dev": {
     "psr-4": {
       "Liberu\\Analytics\\Core\\Tests\\": "tests/"
